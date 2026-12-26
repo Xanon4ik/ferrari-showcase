@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <link rel="icon" type="image/png" href="https://thumb.wikimedia.org/wikipedia/en/thumb/3/36/Prancing_horse.svg/330px-Prancing_horse.svg.png">
+  <title>Ferrari — Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://static.sketchfab.com/api/sketchfab-viewer-1.12.1.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Ferrari home">
+      <span class="shield"><img src="https://thumb.wikimedia.org/wikipedia/en/thumb/3/36/Prancing_horse.svg/330px-Prancing_horse.svg.png" alt="Ferrari prancing horse"></span>
+      <span>FERRARI</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#models">Models</a>
+      <a href="#legacy">Legacy</a>
+      <a href="#experience">Experience</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media" role="img" aria-label="Ferrari 812 Superfast"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Born in Maranello</p>
+        <h1>BEYOND<br><em>LIMITS</em></h1>
+        <div class="hero-model-info">
+          <h2>Ferrari 812 Superfast</h2>
+          <p>A front-mid-engine grand tourer with a naturally aspirated 6.5-liter V12.</p>
+          <p class="hero-model-price">Original U.S. launch price · approx. $315,000</p>
+        </div>
+        <a class="primary-button" href="#models">
+          Discover the models
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="hero-spec">
+        <div>
+          <strong>2.9 s</strong>
+          <span>0–100 km/h</span>
+        </div>
+        <div>
+          <strong>789 hp</strong>
+          <span>Maximum power</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="models" id="models">
+      <div class="section-heading">
+        <p class="eyebrow">The fastest Ferraris</p>
+        <h2>BUILT FOR SPEED</h2>
+      </div>
+      <div class="model-grid">
+        <article class="model-card" data-model="LaFerrari" data-type="Hybrid · V12" data-power="937 hp" data-speed="350 km/h" data-zero="2.4 s" data-price="Approx. $1,400,000" tabindex="0" role="button" aria-label="View LaFerrari details">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/LaFerrari_in_Beverly_Hills_%2814563979888%29.jpg/1280px-LaFerrari_in_Beverly_Hills_%2814563979888%29.jpg" alt="Ferrari LaFerrari">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Hybrid · V12</p>
+            <h3>LaFerrari</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+        <article class="model-card" data-model="812 Competizione" data-type="Front-mid engine · V12" data-power="819 hp" data-speed="340 km/h" data-zero="2.9 s" data-price="Approx. $601,000" tabindex="0" role="button" aria-label="View 812 Competizione details">
+          <img src="https://media.sketchfab.com/models/2a1c6415c50048e0abdca02067fae59d/thumbnails/235bb6856a064ae18a800c4520cf3d93/fcb4e7215160442097f356f2b940dc64.jpeg" alt="Ferrari 812 Competizione">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Front-mid engine · V12</p>
+            <h3>812 Competizione</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+        <article class="model-card" data-model="F8 Tributo" data-type="Berlinetta · V8" data-power="710 hp" data-speed="340 km/h" data-zero="2.9 s" data-price="Approx. $276,550" tabindex="0" role="button" aria-label="View F8 Tributo details">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2020_Ferrari_F8_Tributo_3.9.jpg/1280px-2020_Ferrari_F8_Tributo_3.9.jpg" alt="2020 Ferrari F8 Tributo">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Berlinetta · V8</p>
+            <h3>F8 Tributo</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+      </div>
+      <div class="model-grid more-models" id="more-models" hidden>
+        <article class="model-card" data-model="SF90 XX Stradale" data-type="Plug-in hybrid · V8" data-power="1,016 hp" data-speed="320 km/h" data-zero="2.3 s" data-price="Approx. $890,000" tabindex="0" role="button" aria-label="View SF90 XX Stradale details">
+          <img src="https://media.sketchfab.com/models/2c80c667232544649328cf3589921bcd/thumbnails/e6e1f4a8847d4941a12049f7019c97b0/52b82a62aa5f468ab34ddba2efb706d0.jpeg" alt="Ferrari SF90 XX Stradale">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Plug-in hybrid · V8</p>
+            <h3>SF90 XX Stradale</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+        <article class="model-card" data-model="Purosangue" data-type="SUV · V12" data-power="715 hp" data-speed="312 km/h" data-zero="3.3 s" data-price="Approx. $398,350" tabindex="0" role="button" aria-label="View Purosangue details">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ferrari_Purosangue_DSC_7008.jpg/1280px-Ferrari_Purosangue_DSC_7008.jpg" alt="Ferrari Purosangue">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Four-door · V12</p>
+            <h3>Purosangue</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+        <article class="model-card" data-model="Roma" data-type="Berlinetta · V8" data-power="612 hp" data-speed="320 km/h" data-zero="3.4 s" data-price="Approx. $222,620" tabindex="0" role="button" aria-label="View Ferrari Roma details">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2021_Ferrari_Roma_in_Rosso_Fiorano%2C_front_right.jpg/1280px-2021_Ferrari_Roma_in_Rosso_Fiorano%2C_front_right.jpg" alt="2021 Ferrari Roma">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Berlinetta · V8</p>
+            <h3>Roma</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+        <article class="model-card" data-model="F40" data-type="Berlinetta · V8 twin-turbo" data-power="471 hp" data-speed="324 km/h" data-zero="4.1 s" data-price="Approx. $399,150" tabindex="0" role="button" aria-label="View Ferrari F40 details">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/F40_Ferrari_20090509.jpg/1280px-F40_Ferrari_20090509.jpg" alt="Ferrari F40">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Berlinetta · V8 twin-turbo</p>
+            <h3>F40</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+        <article class="model-card" data-model="488 Pista Widebody" data-type="Berlinetta · twin-turbo V8" data-power="710 hp" data-speed="340 km/h" data-zero="2.85 s" data-price="Approx. $350,000*" tabindex="0" role="button" aria-label="View Ferrari 488 Pista Widebody details">
+          <img src="https://media.sketchfab.com/models/16c28f5b3ed24991ac3d1208f4a8bc1f/thumbnails/d137140e225d42c283488a5f06e65bce/04d1b654bfc7468a92243ebe7637cf0b.jpeg" alt="Ferrari 488 Pista Widebody">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Berlinetta · twin-turbo V8</p>
+            <h3>488 Pista Widebody</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+        <article class="model-card" data-model="296 GT3" data-type="Racing car · twin-turbo V6" data-power="600 hp" data-speed="Track dependent" data-zero="Track car" data-price="Not publicly listed" tabindex="0" role="button" aria-label="View Ferrari 296 GT3 details">
+          <img src="https://media.sketchfab.com/models/a463226115184535928ec75660c6571f/thumbnails/91d56afd980742a3a2d6fd0651dc028e/fd372d59a7e740d7a609a2f6b9c854a0.jpeg" alt="Ferrari 296 GT3">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>GT racing car · V6</p>
+            <h3>296 GT3</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+        <article class="model-card" data-model="348 TB" data-type="Berlinetta · V8" data-power="296 hp" data-speed="275 km/h" data-zero="5.6 s" data-price="Approx. $95,000" tabindex="0" role="button" aria-label="View Ferrari 348 TB details">
+          <img src="https://media.sketchfab.com/models/4fb556e70394423ba20c63e8b359ea1c/thumbnails/bb1fe66b1930440c87e3395bcdd9c9df/4be0ce07796b42d09aa35367d7c4b90b.jpeg" alt="1989 Ferrari 348 TB">
+          <div class="card-overlay"></div>
+          <div class="card-copy">
+            <p>Berlinetta · V8</p>
+            <h3>348 TB</h3>
+            <span class="card-link">Explore model <b>→</b></span>
+          </div>
+        </article>
+      </div>
+      <button class="more-models-button" type="button" aria-expanded="false" aria-controls="more-models">
+        More Ferrari models <span aria-hidden="true">+</span>
+      </button>
+      <p class="pricing-note">Approximate original U.S. launch prices, not current resale values. Options and fees vary. *The 488 Pista price is for the standard factory model; the custom widebody has no fixed MSRP. Ferrari does not publish a standard U.S. MSRP for the 296 GT3.</p>
+    </section>
+
+    <section class="legacy" id="legacy">
+      <div class="legacy-image">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/4gkfYynak1o?autoplay=1&amp;mute=1&amp;controls=0&amp;loop=1&amp;playlist=4gkfYynak1o&amp;playsinline=1&amp;modestbranding=1&amp;rel=0&amp;vq=small"
+          title="Ferrari F40 Mountain Run by PROJECT1"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin"
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="legacy-copy">
+        <p class="eyebrow">Since 1947</p>
+        <h2>THE ART OF<br>PERFORMANCE</h2>
+        <p>Every curve carries a purpose. Every detail is shaped by speed. A legacy of racing, precision and unmistakable Italian design.</p>
+        <p class="legacy-credit">Video: <a href="https://www.youtube.com/watch?v=4gkfYynak1o" target="_blank" rel="noreferrer">Ferrari F40 Mountain Run by PROJECT1 ↗</a></p>
+        <a class="text-link" href="#experience">Discover our history <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <p class="eyebrow">The Ferrari experience</p>
+      <h2>FEEL THE<br><a href="https://www.ferrari.com/" aria-label="Visit the official Ferrari website"><em>ROAR</em></a></h2>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top"><span class="shield"><img src="https://thumb.wikimedia.org/wikipedia/en/thumb/3/36/Prancing_horse.svg/330px-Prancing_horse.svg.png" alt="Ferrari prancing horse"></span><span>FERRARI</span></a>
+    <p>Independent Ferrari fan concept · Photos: <a href="https://commons.wikimedia.org/wiki/Category:Ferrari" target="_blank" rel="noreferrer">Wikimedia Commons</a> · 3D models by credited Sketchfab creators. Ferrari is a trademark of Ferrari S.p.A.</p>
+  </footer>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#models">Models</a>
+    <a href="#legacy">Legacy</a>
+    <a href="#experience">Experience</a>
+  </div>
+
+  <div class="model-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <button class="modal-close" type="button" aria-label="Close model details">×</button>
+    <div class="modal-panel">
+      <section class="modal-stage" aria-label="Interactive 3D model controls">
+        <div class="viewer-canvas">
+          <iframe id="modal-model-iframe" title="Interactive 3D Ferrari model" allow="autoplay; fullscreen; xr-spatial-tracking" loading="lazy"></iframe>
+          <p class="viewer-status" id="viewer-status" role="status">Loading interactive model…</p>
+        </div>
+        <div class="viewer-controls">
+          <label class="paint-control" for="paint-color">
+            <span>Paint color</span>
+            <input id="paint-color" type="color" value="#e10600" aria-label="Choose car paint color">
+          </label>
+          <button class="engine-button" id="engine-button" type="button" aria-pressed="false">Hear engine</button>
+          <span class="engine-status" id="engine-status" role="status">Model-specific recording ready</span>
+          <a class="engine-credit" id="engine-credit" href="#" target="_blank" rel="noreferrer">Open recording source ↗</a>
+        </div>
+      </section>
+      <div class="modal-info">
+        <p class="eyebrow" id="modal-type"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-description" id="modal-description"></p>
+        <div class="modal-price">
+          <span>Original U.S. launch price</span>
+          <strong id="modal-price"></strong>
+          <p class="modal-price-note" id="modal-price-note"></p>
+        </div>
+        <div class="modal-specs">
+          <div><strong id="modal-power"></strong><span>Maximum power</span></div>
+          <div><strong id="modal-speed"></strong><span>Top speed</span></div>
+          <div><strong id="modal-zero"></strong><span>0–100 km/h</span></div>
+        </div>
+        <a class="modal-credit" id="modal-model-credit" href="#" target="_blank" rel="noreferrer"></a>
+        <div class="engine-player" id="engine-player" hidden>
+          <iframe id="engine-video" title="Ferrari engine sound recording" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
