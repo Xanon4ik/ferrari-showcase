@@ -2,10 +2,6 @@
 
 A responsive, Ferrari-focused fan showcase for exploring iconic cars, their specifications, and their sound.
 
-## Live website
-
-[Visit the Ferrari showcase](https://xanon4ik.github.io/ferrari-showcase/)
-
 ## Features
 
 - Responsive layouts for desktop and mobile
@@ -13,16 +9,6 @@ A responsive, Ferrari-focused fan showcase for exploring iconic cars, their spec
 - Model detail views with 3D viewers and selectable paint colors
 - Model-specific engine recordings embedded from YouTube
 - Ferrari F40 driving video and media source credits
-
-## Run locally
-
-This is a static site with no build step or package installation required. From the project folder, run:
-
-```powershell
-python -m http.server 8000
-```
-
-Then open [http://localhost:8000](http://localhost:8000).
 
 ## Technology
 
